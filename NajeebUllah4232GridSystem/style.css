@@ -1,0 +1,31 @@
+body {
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.page-card {
+    background: #ffffff;
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hover-paragraph {
+    background: #f8f9fa;
+    padding: 15px 16px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    margin-bottom: 12px;
+}
+
+.hover-active {
+    background-color: #d1ecf1 !important;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+}
